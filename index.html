@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosso Dia </title>
+    <link rel="icon" href="./favicon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="logo">
+            <img src="netflix logo.png" alt="" width="80px">
+        </div>
+        
+        <nav>
+            <a href="#"> Início</a>
+            <a href="#"> Séries</a>
+            <a href="#"> Filmes</a>
+            <a href="#"> Minha lista</a>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <div class="conteudo">
+
+            <p class="title"> Any e Camilla </p>
+
+            <div class="detalhes">
+                <span> 26 DE MAIO - 2 TEMPORADAS</span>
+                <span class="stars">
+                   <i class="fa-solid fa-star" style="color: rgb(234, 27, 27);"></i>
+                   <i class="fa-solid fa-star" style="color: rgb(234, 27, 27);"></i>
+                   <i class="fa-solid fa-star" style="color: rgb(234, 27, 27);"></i>
+                   <i class="fa-solid fa-star" style="color: rgb(234, 27, 27);"></i>
+                   <i class="fa-solid fa-star" style="color: rgb(234, 27, 27);"></i>
+                </span>
+            </div>
+
+                <p class="descricao">
+                    Nosso amor não precisa ser perfeito para ser incrível, pois ele é real, é sincero, e é isso que importa. A gente se entende no olhar, se apoia quando as coisas apertam e se diverte nos momentos mais simples. Já enfrentamos dias bons e outros nem tão fáceis assim, mas em todos eles, ter você ao meu lado fez tudo valer a pena.
+                    Você é o meu abrigo, minha calma nos dias difíceis e a pessoa com quem eu mais gosto de estar, em qualquer situação. Foi com você que eu entendi que amar é dividir a vida, cuidar, crescer junto. E mesmo quando surgem desafios, o que a gente tem só fica mais forte.
+                    Eu admiro muito quem você é, sua força, seu carinho comigo e o cuidado que você tem com o nosso amor. Não posso prometer ser perfeita, mas prometo continuar tentando, todos os dias, ser alguém melhor pra você, te amar cada vez mais e construir uma história cheia de momentos lindos ao seu lado.
+                    Feliz 2 anos de namoro, minha futura esposa. Eu te amo com tudo que sou. 🤍
+                </p>
+
+                <div class="botoes">
+                <button><i class="fa-solid fa-play"></i> Assistir</button>
+
+                    <button onclick="toggleFavorito()">
+                <i id="icone-coracao" class="fa-solid fa-heart"></i> Favoritar</button>
+                </div>
+
+            </div>
+    </section>
+
+    <section class="momentos">
+        <h2> Nossos Momentos </h2>
+
+        <div class="swiper">
+        <!-- Additional required wrapper -->
+        <div class="swiper-wrapper">
+            <!-- Slides -->
+            <div class="swiper-slide"> <img src="./fotos/2.jpeg" loading="lazy" ></div>
+            <div class="swiper-slide"> <img src="./fotos/5.jpeg" loading="lazy"></div>
+            <div class="swiper-slide"> <img src="./fotos/4.jpeg" loading="lazy"></div>
+            <div class="swiper-slide"> <img src="./fotos/14.jpeg" loading="lazy"></div>
+            <div class="swiper-slide"> <img src="./fotos/13.jpeg" loading="lazy"></div>
+            <div class="swiper-slide"> <img src="./fotos/11.jpeg" loading="lazy"></div>
+            <div class="swiper-slide"> <img src="./fotos/3.jpeg" loading="lazy"></div>
+            <div class="swiper-slide"> <img src="./fotos/6.jpeg" loading="lazy"></div>
+            <div class="swiper-slide"> <img src="./fotos/7.jpeg" loading="lazy"></div>
+            <div class="swiper-slide"> <img src="./fotos/8.jpeg" loading="lazy"></div>
+            <div class="swiper-slide"> <img src="./fotos/9.jpeg" loading="lazy"></div>
+            <div class="swiper-slide"> <img src="./fotos/10.jpeg" loading="lazy"></div>
+            <div class="swiper-slide"> <img src="./fotos/16.jpeg" loading="lazy"></div>
+            <div class="swiper-slide"> <img src="./fotos/12.jpeg" loading="lazy"></div>
+            <div class="swiper-slide"> <img src="./fotos/17.jpeg" loading="lazy"></div>
+            <div class="swiper-slide"> <img src="./fotos/19.jpeg" loading="lazy"></div>
+            <div class="swiper-slide"> <img src="./fotos/20.jpeg" loading="lazy"></div>
+        </div>
+    </div>
+</section>
+
+    <footer>
+       <p>© 2024 • O começo de uma história escrita por nós</p>
+       <p>Última atualização: para sempre</p>
+    </footer>
+
+ <!-- CORAÇÕES -->
+<script>
+function toggleFavorito() {
+    const coracao = document.getElementById("icone-coracao");
+
+    if (coracao.style.color === "red") {
+        coracao.style.color = "white";
+    } else {
+        coracao.style.color = "red";
+    }
+
+    coracao.style.transform = "scale(1.3)";
+    setTimeout(() => {
+        coracao.style.transform = "scale(1)";
+    }, 150);
+}
+
+setInterval(() => {
+    const coracao = document.createElement("div");
+    coracao.innerHTML = "❤️";
+
+    coracao.style.position = "fixed";
+    coracao.style.left = Math.random() * 100 + "vw";
+    coracao.style.top = "100vh";
+    coracao.style.fontSize = "14px";
+    coracao.style.opacity = "0.3";
+    coracao.style.pointerEvents = "none";
+    coracao.style.zIndex = "0";
+
+    document.body.appendChild(coracao);
+
+    setTimeout(() => {
+        coracao.style.transition = "3s linear";
+        coracao.style.top = "-10vh";
+    }, 100);
+
+    setTimeout(() => {
+        coracao.remove();
+    }, 3000);
+}, 800);
+</script>
+
+<!-- SWIPER -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+<script>
+const swiper = new Swiper('.swiper', {
+    loop: true,
+    autoplay: {
+    delay: 2500,
+    disableOnInteraction: false,
+    },
+    slidesPerView: 2,
+    spaceBetween: 10,
+    breakpoints: {
+        600: {
+            slidesPerView: 3,
+            spaceBetween: 15,
+        },
+        900: {
+            slidesPerView: 4,
+            spaceBetween: 30,
+        }
+    }
+});
+</script>
+</body>
+</html>
